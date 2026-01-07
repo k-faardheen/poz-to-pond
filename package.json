@@ -1,0 +1,20 @@
+{
+  "bin": {
+    "pozetopond": "./index.ts"
+  },
+  "name": "poz-to-pond",
+  "module": "index.ts",
+  "type": "module",
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/cli-table": "^0.3.4"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "cli-table": "^0.3.11",
+    "date-fns": "^4.1.0",
+    "figlet": "^1.9.4"
+  }
+}
